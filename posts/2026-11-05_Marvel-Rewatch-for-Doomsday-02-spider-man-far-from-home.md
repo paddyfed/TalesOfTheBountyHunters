@@ -2,7 +2,7 @@
 title: "Marvel Rewatch for Doomsday - Spider-Man Far From Home (2019)"
 date: "2026-11-05"
 prevArticle: "2026-11-05_Marvel-Rewatch-for-Doomsday-01-X-men-dark-phoenix"
-nextArticle: ""
+nextArticle: "2026-11-07_Solar-Update-October-2026"
 tags: Doomsday - Rewatch - Marvel - Sony Pictures - Spider-Man
 ---
 
