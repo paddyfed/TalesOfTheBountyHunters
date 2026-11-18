@@ -2,7 +2,7 @@
 title: "Marvel Rewatch for Doomsday - Wandavision (2021)"
 date: "2026-11-11"
 prevArticle: "2026-11-07_Solar-Update-October-2026"
-nextArticle: ""
+nextArticle: "2026-11-17_Marvel-Rewatch-for-Doomsday-falcon-and-the-winter-soldier"
 tags: Doomsday - Rewatch - Marvel - MCU - TV - Wanda - Vision
 ---
 
