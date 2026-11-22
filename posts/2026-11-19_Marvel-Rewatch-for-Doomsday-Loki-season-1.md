@@ -2,7 +2,7 @@
 title: "Marvel Rewatch for Doomsday - Loki (Season 1) (2021)"
 date: "2026-11-19"
 prevArticle: "2026-11-17_Marvel-Rewatch-for-Doomsday-falcon-and-the-winter-soldier"
-nextArticle: ""
+nextArticle: "2026-11-20_Marvel-Rewatch-for-Doomsday-Black-Widow"
 tags: Doomsday - Rewatch - Marvel - MCU - TV - Loki
 ---
 
