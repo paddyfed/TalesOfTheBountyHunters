@@ -2,7 +2,7 @@
 title: "Marvel Rewatch for Doomsday - The Falcon and The Winter Soldier (2021)"
 date: "2026-11-17"
 prevArticle: "2026-11-11_Marvel-Rewatch-for-Doomsday-wandavision"
-nextArticle: ""
+nextArticle: "2026-11-19_Marvel-Rewatch-for-Doomsday-Loki-season-1"
 tags: Doomsday - Rewatch - Marvel - MCU - TV - Falcon - Winter Soldier
 ---
 
