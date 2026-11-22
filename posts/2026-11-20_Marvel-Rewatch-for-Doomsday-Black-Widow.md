@@ -2,7 +2,7 @@
 title: "Marvel Rewatch for Doomsday - Black Widow (2021)"
 date: "2026-11-20"
 prevArticle: "2026-11-19_Marvel-Rewatch-for-Doomsday-Loki-season-1"
-nextArticle: ""
+nextArticle: "2026-11-21_Marvel-Rewatch-for-Doomsday-shang-chi-and-the-legend-of-the-ten-rings"
 tags: Doomsday - Rewatch - Marvel - MCU - Black Widow
 ---
 
