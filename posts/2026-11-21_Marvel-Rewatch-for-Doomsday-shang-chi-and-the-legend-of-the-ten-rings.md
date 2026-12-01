@@ -2,7 +2,7 @@
 title: "Marvel Rewatch for Doomsday - Shang-Chi and the Legend of the Ten Rings (2021)"
 date: "2026-11-21"
 prevArticle: "2026-11-20_Marvel-Rewatch-for-Doomsday-Black-Widow"
-nextArticle: ""
+nextArticle: "2026-11-24_Marvel-Rewatch-for-Doomsday-eternals"
 tags: Doomsday - Rewatch - Marvel - MCU - Black Widow
 ---
 
