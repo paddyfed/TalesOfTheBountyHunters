@@ -411,7 +411,7 @@ const moviesToWatch = [
     week: "11",
     release: "2021-12-17",
     dateSeen: "2026-11-30",
-    url: "2026-11-21_Marvel-Rewatch-for-Doomsday-shang-chi-and-the-legend-of-the-ten-rings",
+    url: "2026-11-30_Marvel-Rewatch-for-Doomsday-spider-man-no-way-home",
   },
   { id: 54, title: "Moon Knight (1-3)", week: "11", release: "2022-03-30" },
   { id: 55, title: "Moon Knight (4-6)", week: "11", release: "2022-03-30" },

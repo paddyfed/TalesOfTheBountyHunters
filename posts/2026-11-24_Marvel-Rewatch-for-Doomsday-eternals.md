@@ -2,7 +2,7 @@
 title: "Marvel Rewatch for Doomsday - Eternals (2021)"
 date: "2026-11-24"
 prevArticle: "2026-11-21_Marvel-Rewatch-for-Doomsday-shang-chi-and-the-legend-of-the-ten-rings"
-nextArticle: ""
+nextArticle: "2026-11-30_Marvel-Rewatch-for-Doomsday-spider-man-no-way-home"
 tags: Doomsday - Rewatch - Marvel - MCU - Eternals
 ---
 
