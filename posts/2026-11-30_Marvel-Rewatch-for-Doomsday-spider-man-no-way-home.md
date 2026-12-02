@@ -2,7 +2,7 @@
 title: "Marvel Rewatch for Doomsday - Spider-Man No Way Home (2021)"
 date: "2026-11-30"
 prevArticle: "2026-11-24_Marvel-Rewatch-for-Doomsday-eternals"
-nextArticle: ""
+nextArticle: "2026-12-01_Marvel-Rewatch-for-Doomsday-doctor-strange-multiverse-of-madness"
 tags: Doomsday - Rewatch - Marvel - MCU - Spider-Man
 ---
 

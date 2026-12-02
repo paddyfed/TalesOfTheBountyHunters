@@ -420,6 +420,8 @@ const moviesToWatch = [
     title: "Doctor Strange in the Multiverse of Madness",
     week: "12",
     release: "2022-05-06",
+    dateSeen: "2026-12-01",
+    url: "2026-12-01_Marvel-Rewatch-for-Doomsday-doctor-strange-multiverse-of-madness",
   },
   { id: 57, title: "Ms. Marvel (1-3)", week: "12", release: "2022-06-08" },
   { id: 58, title: "Ms. Marvel (4-6)", week: "12", release: "2022-06-08" },
