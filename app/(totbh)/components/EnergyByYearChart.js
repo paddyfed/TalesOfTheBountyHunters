@@ -186,16 +186,16 @@ export default function EnergyByYearChart() {
         },
 
         {
-          x: "2023",
-          y: 205.711,
-        },
-        {
           x: "2024",
           y: 146.536,
         },
         {
           x: "2025",
           y: 197.317,
+        },
+        {
+          x: "2026",
+          y: 166.603,
         },
 
         {
@@ -341,10 +341,7 @@ export default function EnergyByYearChart() {
           x: "2026",
           y: 46.46,
         },
-        {
-          x: "2023",
-          y: 18.557,
-        },
+
         {
           x: "2024",
           y: 4.308,
@@ -352,6 +349,10 @@ export default function EnergyByYearChart() {
         {
           x: "2025",
           y: 10.47,
+        },
+        {
+          x: "2026",
+          y: 5.76,
         },
 
         {
@@ -499,16 +500,16 @@ export default function EnergyByYearChart() {
         },
 
         {
-          x: "2023",
-          y: 361.32,
-        },
-        {
           x: "2024",
           y: 581.971,
         },
         {
           x: "2025",
           y: 587.802,
+        },
+        {
+          x: "2026",
+          y: 636.176,
         },
 
         {

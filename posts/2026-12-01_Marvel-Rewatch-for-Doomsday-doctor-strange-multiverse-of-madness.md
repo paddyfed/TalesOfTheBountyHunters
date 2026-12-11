@@ -2,7 +2,7 @@
 title: "Marvel Rewatch for Doomsday - Doctor Strange in the Multiverse of Madness (2022)"
 date: "2026-12-01"
 prevArticle: "2026-11-30_Marvel-Rewatch-for-Doomsday-spider-man-no-way-home"
-nextArticle: ""
+nextArticle: "2026-12-03_Marvel-Rewatch-for-Doomsday-ms-marvel"
 tags: Doomsday - Rewatch - Marvel - MCU - Doctor Strange
 ---
 
