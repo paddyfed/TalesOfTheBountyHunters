@@ -2,7 +2,7 @@
 title: "Solar Update - November 2026"
 date: "2026-12-10"
 prevArticle: "2026-12-08_Marvel-Rewatch-for-Doomsday-03-ant-man-and-the-wasp-Quantumania"
-nextArticle: ""
+nextArticle: "2026-12-17_Marvel-Rewatch-for-Doomsday-guardians-of-the-galaxy-vol-3"
 tags: Solar Panels - Solar Update
 month: "11"
 year: "2026"

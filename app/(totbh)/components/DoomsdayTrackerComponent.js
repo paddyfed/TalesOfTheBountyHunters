@@ -492,6 +492,8 @@ const moviesToWatch = [
     title: "Guardians of the Galaxy Vol. 3",
     week: "14",
     release: "2023-05-05",
+    dateSeen: "2026-12-17",
+    url: "2026-12-17_Marvel-Rewatch-for-Doomsday-guardians-of-the-galaxy-vol-3",
   },
   { id: 67, title: "Secret Invasion (1-3)", week: "14", release: "2023-06-21" },
   { id: 68, title: "Secret Invasion (4-6)", week: "14", release: "2023-06-21" },
